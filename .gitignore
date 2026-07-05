@@ -1,0 +1,13 @@
+# Harbor run output
+jobs/
+
+# Backups from local calibration
+*.bak
+*.golden
+
+# Python / pytest caches
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store
